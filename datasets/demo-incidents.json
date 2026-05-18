@@ -1,0 +1,82 @@
+[
+  {
+    "type": "Flood",
+    "location": "G-10 Islamabad",
+    "coordinates": {
+      "lat": 33.6844,
+      "lng": 73.0479
+    },
+    "severity": "Critical",
+    "confidence": 94,
+    "status": "Active",
+    "description": "Heavy rainfall causing flash flooding in G-10 sector. Multiple vehicles stranded.",
+    "source": "Social Media",
+    "reportedBy": "Citizen Report",
+    "affectedZones": ["G-10", "G-9", "G-11"],
+    "riskLevel": "Critical"
+  },
+  {
+    "type": "Traffic Blockage",
+    "location": "Blue Area",
+    "coordinates": {
+      "lat": 33.7150,
+      "lng": 73.0580
+    },
+    "severity": "High",
+    "confidence": 88,
+    "status": "Active",
+    "description": "Major traffic congestion due to road construction and accident.",
+    "source": "Traffic API",
+    "reportedBy": "System",
+    "affectedZones": ["Blue Area", "Constitution Avenue"],
+    "riskLevel": "High"
+  },
+  {
+    "type": "Fire",
+    "location": "F-8 Markaz",
+    "coordinates": {
+      "lat": 33.6920,
+      "lng": 73.0300
+    },
+    "severity": "Critical",
+    "confidence": 95,
+    "status": "Active",
+    "description": "Building fire reported in commercial area. Emergency services dispatched.",
+    "source": "Citizen Report",
+    "reportedBy": "Anonymous",
+    "affectedZones": ["F-8"],
+    "riskLevel": "Critical"
+  },
+  {
+    "type": "Accident",
+    "location": "Murree Road",
+    "coordinates": {
+      "lat": 33.6900,
+      "lng": 73.0400
+    },
+    "severity": "High",
+    "confidence": 82,
+    "status": "Active",
+    "description": "Multi-vehicle collision reported. Traffic blocked in both directions.",
+    "source": "Traffic API",
+    "reportedBy": "Traffic Control",
+    "affectedZones": ["Murree Road"],
+    "riskLevel": "High"
+  },
+  {
+    "type": "Heatwave",
+    "location": "Islamabad",
+    "coordinates": {
+      "lat": 33.6844,
+      "lng": 73.0479
+    },
+    "severity": "Medium",
+    "confidence": 78,
+    "status": "Active",
+    "description": "Extreme heat conditions. Temperature above 40°C.",
+    "source": "Weather API",
+    "reportedBy": "Weather Service",
+    "affectedZones": ["All Sectors"],
+    "riskLevel": "Medium"
+  }
+]

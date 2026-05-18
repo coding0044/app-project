@@ -1,0 +1,50 @@
+[
+  {
+    "agent": "Signal Collection",
+    "action": "Processed report",
+    "decision": "Extracted 5 keywords from flood report",
+    "reasoning": "Detected Urdu keywords: pani, bhar, barsaat",
+    "confidence": 85,
+    "timestamp": "2026-05-15T10:30:00Z"
+  },
+  {
+    "agent": "Crisis Detection",
+    "action": "Classified incident",
+    "decision": "Detected Flood with 94% confidence",
+    "reasoning": "High correlation between rainfall data and social media reports",
+    "confidence": 94,
+    "timestamp": "2026-05-15T10:31:00Z"
+  },
+  {
+    "agent": "Situation Analysis",
+    "action": "Analyzed incident",
+    "decision": "Risk level: Critical",
+    "reasoning": "Heavy rainfall + traffic congestion + multiple flood reports = Urban Flooding",
+    "confidence": 90,
+    "timestamp": "2026-05-15T10:32:00Z"
+  },
+  {
+    "agent": "Action Planning",
+    "action": "Generated response plan",
+    "decision": "Created 6 actions for flood response",
+    "reasoning": "Critical severity requires immediate rescue and traffic diversion",
+    "confidence": 88,
+    "timestamp": "2026-05-15T10:33:00Z"
+  },
+  {
+    "agent": "Simulation",
+    "action": "Ran response simulation",
+    "decision": "Simulated 3 scenarios",
+    "reasoning": "AI-coordinated response shows 45% traffic reduction",
+    "confidence": 85,
+    "timestamp": "2026-05-15T10:34:00Z"
+  },
+  {
+    "agent": "Outcome Evaluation",
+    "action": "Evaluated outcomes",
+    "decision": "Traffic reduced by 45%",
+    "reasoning": "Simulation shows significant improvement with coordinated response",
+    "confidence": 92,
+    "timestamp": "2026-05-15T10:35:00Z"
+  }
+]
